@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171320">
+  <meta name="description" content="Step-by-step videos for creating gamepasses and fixing common gamepass errors.">
+  <title>Elora's Starry Picks | Gamepass Guides</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f7f3fb;
+      --muted: #c4bdce;
+      --background: #171320;
+      --panel: #211a2d;
+      --plum: #a989d1;
+      --pink: #eeb1d1;
+      --line: rgb(255 255 255 / 12%);
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: "Segoe UI", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-width: 320px;
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 50% -20%, rgb(101 72 135 / 30%), transparent 58%),
+        var(--background);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.6;
+    }
+
+    .page {
+      width: min(1120px, calc(100% - 40px));
+      margin: auto;
+    }
+
+    .site-header {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      display: flex;
+      min-height: 78px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 1.12rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 40px;
+      height: 40px;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--plum);
+      color: var(--background);
+      font-family: var(--sans);
+      font-size: 1.3rem;
+    }
+
+    .header-label {
+      color: var(--muted);
+      font-size: 0.83rem;
+    }
+
+    main {
+      padding: clamp(52px, 8vw, 88px) 0 80px;
+    }
+
+    .intro {
+      max-width: 700px;
+      margin: 0 auto 42px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 13px;
+      color: var(--pink);
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    p {
+      margin-top: 0;
+    }
+
+    h1,
+    h2 {
+      font-family: var(--serif);
+      font-weight: 500;
+      letter-spacing: -0.025em;
+    }
+
+    h1 {
+      margin-bottom: 15px;
+      font-size: clamp(2.6rem, 6vw, 4.5rem);
+      line-height: 1.05;
+    }
+
+    .intro-copy {
+      max-width: 550px;
+      margin: auto;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    .guide-grid {
+      display: grid;
+      gap: 22px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .guide-card {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgb(33 26 45 / 88%);
+      box-shadow: 0 16px 48px rgb(0 0 0 / 16%);
+    }
+
+    .video-frame {
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 50% 120%, rgb(177 128 213 / 38%), transparent 60%),
+        linear-gradient(135deg, #34264a, #171320);
+    }
+
+    .video-frame video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: transparent;
+      object-fit: contain;
+    }
+
+    .guide-copy {
+      padding: 19px 21px 22px;
+    }
+
+    .guide-label {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--pink);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin-bottom: 0;
+      font-size: clamp(1.3rem, 2.5vw, 1.65rem);
+      line-height: 1.25;
+    }
+
+    .site-footer {
+      padding: 24px 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.8rem;
+      text-align: center;
+    }
+
+    .site-footer p {
+      margin: 0;
+    }
+
+    @media (max-width: 680px) {
+      .guide-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 460px) {
+      .page {
+        width: min(100% - 28px, 1120px);
+      }
+
+      .header-inner {
+        min-height: 68px;
+      }
+
+      .brand {
+        font-size: 0.98rem;
+      }
+
+      .brand-mark {
+        width: 36px;
+        height: 36px;
+      }
+
+      .header-label {
+        font-size: 0.74rem;
+      }
+
+      .guide-copy {
+        padding: 16px 17px 19px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="page header-inner">
+      <a class="brand" href="#" aria-label="Elora's Starry Picks">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>Elora's Starry Picks</span>
+      </a>
+      <span class="header-label">Gamepass video guides</span>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">Step-by-step tutorials</p>
+      <h1 id="page-title">Gamepass Guides</h1>
+      <p class="intro-copy">Watch the guide for your device to learn how to make a gamepass or fix a common gamepass error.</p>
+    </section>
+
+    <section class="guide-grid" aria-label="Gamepass video guides">
+      <article class="guide-card">
+        <div class="video-frame">
+          <video controls playsinline preload="none" aria-label="How to make a gamepass, desktop version">
+            <source src="videos/how-to-make-gamepass-desktop.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+          </video>
+        </div>
+        <div class="guide-copy">
+          <span class="guide-label">Create a gamepass · Desktop</span>
+          <h2>HOW TO MAKE A GAMEPASS (DESKTOP VER.)</h2>
+        </div>
+      </article>
+
+      <article class="guide-card">
+        <div class="video-frame">
+          <video controls playsinline preload="none" aria-label="How to make a gamepass on mobile">
+            <source src="videos/how-to-make-gamepass-mobile.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+          </video>
+        </div>
+        <div class="guide-copy">
+          <span class="guide-label">Create a gamepass · Mobile</span>
+          <h2>HOW TO MAKE A GAMEPASS (MOBILE)</h2>
+        </div>
+      </article>
+
+      <article class="guide-card">
+        <div class="video-frame">
+          <video controls playsinline preload="none" aria-label="How to fix a gamepass error, desktop version">
+            <source src="videos/fix-gamepass-error-desktop.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+          </video>
+        </div>
+        <div class="guide-copy">
+          <span class="guide-label">Fix an error · Desktop</span>
+          <h2>HOW TO FIX GAMEPASS ERROR (DESKTOP VER.)</h2>
+        </div>
+      </article>
+
+      <article class="guide-card">
+        <div class="video-frame">
+          <video controls playsinline preload="none" aria-label="How to fix a gamepass error on mobile">
+            <source src="videos/fix-gamepass-error-mobile.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+          </video>
+        </div>
+        <div class="guide-copy">
+          <span class="guide-label">Fix an error · Mobile</span>
+          <h2>HOW TO FIX GAMEPASS ERROR (MOBILE)</h2>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Elora's Starry Picks · Gamepass video guides</p>
+  </footer>
+</body>
+</html>
