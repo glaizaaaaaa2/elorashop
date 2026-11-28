@@ -164,29 +164,22 @@
       font-size: 0.92rem;
     }
 
-    .warning-photo-placeholder {
+    .warning-photo {
       display: grid;
       min-height: 190px;
-      align-content: center;
-      justify-items: center;
-      padding: 20px;
-      border: 1px dashed rgb(238 177 209 / 55%);
+      margin: 0;
+      overflow: hidden;
+      place-items: center;
+      border: 1px solid rgb(238 177 209 / 30%);
       border-radius: 13px;
-      background:
-        radial-gradient(circle at 50% 45%, rgb(169 137 209 / 26%), transparent 58%),
-        rgb(23 19 32 / 64%);
-      color: var(--muted);
-      gap: 7px;
-      text-align: center;
+      background: rgb(23 19 32 / 64%);
     }
 
-    .warning-photo-placeholder span:first-child {
-      color: var(--pink);
-      font-size: 2rem;
-    }
-
-    .warning-photo-placeholder span:last-child {
-      font-size: 0.82rem;
+    .warning-photo img {
+      display: block;
+      width: 100%;
+      max-height: 380px;
+      object-fit: contain;
     }
 
     .guide-grid {
@@ -255,7 +248,7 @@
         grid-template-columns: 1fr;
       }
 
-      .warning-photo-placeholder {
+      .warning-photo {
         min-height: 160px;
       }
 
@@ -316,10 +309,9 @@
         <h2 id="pricing-warning">Managed pricing must be <strong>DISABLED!</strong></h2>
         <p>Make sure managed pricing is turned off before following these guides.</p>
       </div>
-      <div class="warning-photo-placeholder" role="img" aria-label="Placeholder for the photo to be added">
-        <span aria-hidden="true">✦</span>
-        <span>Photo will be added here</span>
-      </div>
+      <figure class="warning-photo">
+        <img src="videos/IMG_4943.jpg" alt="Managed pricing is disabled in the gamepass settings" loading="lazy" decoding="async">
+      </figure>
     </aside>
 
     <section class="guide-grid" aria-label="Gamepass video guides">
